@@ -1,0 +1,21 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "probe2123",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-14",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PROBE",
+        "class_name": "Probe"
+      }
+    ]
+  },
+  "exports": {
+    "Probe": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}
